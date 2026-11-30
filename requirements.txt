@@ -1,0 +1,2 @@
+# No third-party dependencies — first-customer-finder is pure Python
+# standard library (csv, json, argparse, pathlib). Nothing to install.
